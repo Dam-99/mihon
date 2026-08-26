@@ -944,4 +944,12 @@
     <string name="pref_redact_sensitive_headers">遮蔽敏感標頭</string>
     <string name="pref_redact_sensitive_headers_summary">在紀錄中遮蔽特定的敏感內容。與他人分享紀錄時，請保持開啟以維護自身安全。</string>
     <string name="no_app_found">找不到可開啟此內容的應用程式</string>
+    <string name="pref_launcher_alias">應用程式圖示和名稱</string>
+    <string name="pref_launcher_alias_summary">變更應用程式的名稱和圖示</string>
+    <string name="pref_launcher_alias_apply_title">要套用變更嗎？</string>
+    <string name="pref_launcher_alias_apply_message">App現在將重新啟動，以套用圖示和名稱變更。</string>
+    <string name="pref_launcher_alias_pending_title">品牌變更待處理</string>
+    <string name="pref_launcher_alias_pending_message">重新啟動應用程式，變更即可生效。</string>
+    <string name="action_restart_app">重啓</string>
+    <string name="label_restart_pending">重啓掛起</string>
 </resources>
